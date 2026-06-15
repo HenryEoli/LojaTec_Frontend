@@ -1,0 +1,1 @@
+# LojaTec_Frontend
